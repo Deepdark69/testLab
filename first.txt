@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 this is first test 1st file.
+=======
+create databases Deep;
+>>>>>>> 1b4e561 (add first.txt file)
